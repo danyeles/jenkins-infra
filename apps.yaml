@@ -39,3 +39,5 @@ apps:
     config: configs/uptime-kuma.yaml
   - name: ntfy
     config: configs/ntfy.yaml
+  - name: actual
+    config: configs/actual.yaml
