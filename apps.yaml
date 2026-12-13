@@ -33,3 +33,9 @@ apps:
     config: configs/sortarr.yaml
   - name: frigate
     config: configs/frigate.yaml
+  - name: scrutiny
+    config: configs/scrutiny.yaml
+  - name: uptime-kuma
+    config: configs/uptime-kuma.yaml
+  - name: ntfy
+    config: configs/ntfy.yaml
