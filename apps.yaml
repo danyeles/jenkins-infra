@@ -31,3 +31,5 @@ apps:
     config: configs/tdarr.yaml
   - name: sortarr
     config: configs/sortarr.yaml
+  - name: frigate
+    config: configs/frigate.yaml
